@@ -22,6 +22,11 @@ pillow >= 11.0.0
 scipy >= 1.16.0
 tqdm >= 4.67.1
 ```
+
+``` bash
+pip install -r requirements.txt
+```
+
 You also need to download LangSAM from the following URL:
 https://github.com/luca-medeiros/lang-segment-anything  
 
