@@ -3,7 +3,8 @@
 ---
 <img src="images/diffusion_pipeline.png" alt="all pipeline">
 
-inpainting pipeline for object addition.
+This repository is for the inpainting pipeline used in our SyNeT pipeline:
+https://anonymous.4open.science/r/SyNet-8B8D/README.md
 
 available inpainting pipeline
 - stabilityai/stable-diffusion-3.5-large
